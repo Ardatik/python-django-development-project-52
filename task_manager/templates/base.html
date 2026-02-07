@@ -9,11 +9,45 @@
 
   {% bootstrap_css %}
   <link rel="stylesheet" href="{% static 'bootstrap/css/headers.css' %}">
-  <!-- Bootstrap Icons -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 </head>
 <body>
-  <div class="container mt-4">
+  <!-- Навбар на всех страницах -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light mb-4">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="{% url 'main_page' %}">{% trans "Task Manager" %}</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="{% url 'users' %}">{% trans "Users" %}</a>
+          </li>
+          {% if user.is_authenticated %}
+            <li class="nav-item">
+              <form method="post" action="{% url 'logout' %}" class="d-inline">
+                {% csrf_token %}
+                <button type="submit" class="btn btn-link nav-link p-0 text-decoration-none">
+                  {% trans "Sign out" %}
+                </button>
+              </form>
+            </li>
+          {% else %}
+            <li class="nav-item">
+              <a class="nav-link" href="{% url 'login' %}">{% trans "Sign in" %}</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="{% url 'create_user' %}">{% trans "Sign up" %}</a>
+            </li>
+          {% endif %}
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container py-2">
+    {% bootstrap_messages %}
     {% block content %}
     {% endblock %}
   </div>

@@ -1,0 +1,140 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-01-08 19:07+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: Russian <LL@li.org>\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : n%10==0 || (n%10>=5 && n%10<=9) || (n%100>=11 && n%100<=14)? 2 : 3);\n"
+
+#: task_manager/templates/base.html:8 task_manager/templates/base.html:18
+msgid "Task Manager"
+msgstr "Менеджер задач"
+
+#: task_manager/templates/base.html:25
+#: task_manager/templates/users/users.html:4
+#: task_manager/templates/users/users.html:8
+msgid "Users"
+msgstr "Пользователи"
+
+#: task_manager/templates/base.html:32
+msgid "Sign out"
+msgstr "Выйти"
+
+#: task_manager/templates/base.html:38 task_manager/templates/login.html:4
+#: task_manager/templates/login.html:11 task_manager/templates/login.html:18
+#: task_manager/templates/users/create.html:25
+msgid "Sign in"
+msgstr "Войти"
+
+#: task_manager/templates/base.html:41 task_manager/templates/login.html:25
+#: task_manager/templates/users/create.html:4
+#: task_manager/templates/users/create.html:11
+#: task_manager/templates/users/create.html:18
+#: task_manager/templates/users/users.html:10
+msgid "Sign up"
+msgstr "Зарегистрироваться"
+
+#: task_manager/templates/index.html:4
+msgid "Task Manager — Home"
+msgstr "Менеджер задач — Главная"
+
+#: task_manager/templates/index.html:11
+msgid "Hello from Hexlet!"
+msgstr "Привет от Hexlet!"
+
+#: task_manager/templates/index.html:12
+msgid "Practical programming courses"
+msgstr "Практические курсы программирования"
+
+#: task_manager/templates/index.html:15
+msgid "Learn more"
+msgstr "Узнать больше"
+
+#: task_manager/templates/login.html:24
+msgid "Don't have an account?"
+msgstr "Нет аккаунта?"
+
+#: task_manager/templates/users/create.html:24
+msgid "Already have an account?"
+msgstr "Уже есть аккаунт?"
+
+#: task_manager/templates/users/update.html:4
+#: task_manager/templates/users/update.html:11
+msgid "Edit profile"
+msgstr "Редактировать профиль"
+
+#: task_manager/templates/users/update.html:18
+msgid "Save changes"
+msgstr "Сохранить изменения"
+
+#: task_manager/templates/users/update.html:24
+msgid "Back to dashboard"
+msgstr "Назад в панель управления"
+
+#: task_manager/templates/users/users.html:18
+msgid "ID"
+msgstr "ID"
+
+#: task_manager/templates/users/users.html:19
+msgid "Username"
+msgstr "Имя пользователя"
+
+#: task_manager/templates/users/users.html:20
+msgid "Full Name"
+msgstr "Полное имя"
+
+#: task_manager/templates/users/users.html:21
+msgid "Date Created"
+msgstr "Дата создания"
+
+#: task_manager/templates/users/users.html:22
+msgid "Actions"
+msgstr "Действия"
+
+#: task_manager/templates/users/users.html:34
+msgid "Edit"
+msgstr "Изменить"
+
+#: task_manager/templates/users/users.html:39
+msgid "Delete"
+msgstr "Удалить"
+
+#: task_manager/templates/users/users.html:47
+msgid "No users found."
+msgstr "Пользователи не найдены."
+
+#: users/forms.py:30 users/forms.py:64
+msgid "User with that email already exists"
+msgstr "Пользователь с таким email уже существует"
+
+#: users/forms.py:45
+msgid "New password"
+msgstr "Новый пароль"
+
+#: users/forms.py:48
+msgid "Leave blank to keep current password."
+msgstr "Оставьте пустым, чтобы сохранить текущий пароль."
+
+#: users/forms.py:51
+msgid "Confirm new password"
+msgstr "Подтвердите новый пароль"
+
+#: users/forms.py:76
+msgid "Both new password fields must be filled if you want to change your password."
+msgstr "Оба поля нового пароля должны быть заполнены, если вы хотите изменить пароль."
+
+#: users/forms.py:80
+msgid "The passwords don't match."
+msgstr "Пароли не совпадают."

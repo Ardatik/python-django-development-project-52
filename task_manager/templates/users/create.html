@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% load i18n django_bootstrap5 %}
+
+{% block title %}{% trans "Sign up" %}{% endblock %}
+
+{% block content %}
+  <div class="row justify-content-center">
+    <div class="col-md-8 col-lg-6">
+      <div class="card shadow-sm">
+        <div class="card-header bg-primary text-white">
+          <h4 class="mb-0">{% trans "Sign up" %}</h4>
+        </div>
+        <div class="card-body">
+          <form method="post">
+            {% csrf_token %}
+            {% bootstrap_form form %}
+            <button type="submit" class="btn btn-primary w-100">
+              {% trans "Sign up" %}
+            </button>
+          </form>
+        </div>
+        <div class="card-footer text-center">
+          <small>
+            {% trans "Already have an account?" %} 
+            <a href="{% url 'login' %}">{% trans "Sign in" %}</a>
+          </small>
+        </div>
+      </div>
+    </div>
+  </div>
+{% endblock %}
